@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Forte | Futuro Sustentável</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="main-wrapper">
+        
+        <header>
+            <div class="ticker-wrap">
+                <div class="ticker">
+                    <div class="logo">AGRO <span>FORTE</span></div>
+                    <div class="logo">AGRO <span>FORTE</span></div>
+                    <div class="logo">AGRO <span>FORTE</span></div>
+                    <div class="logo">AGRO <span>FORTE</span></div>
+                    <div class="logo">AGRO <span>FORTE</span></div>
+                    <div class="logo">AGRO <span>FORTE</span></div>
+                    <div class="logo">AGRO <span>FORTE</span></div>
+                    <div class="logo">AGRO <span>FORTE</span></div>
+                    
+                    <div class="logo">AGRO <span>FORTE</span></div>
+                    <div class="logo">AGRO <span>FORTE</span></div>
+                    <div class="logo">AGRO <span>FORTE</span></div>
+                    <div class="logo">AGRO <span>FORTE</span></div>
+                    <div class="logo">AGRO <span>FORTE</span></div>
+                    <div class="logo">AGRO <span>FORTE</span></div>
+                    <div class="logo">AGRO <span>FORTE</span></div>
+                    <div class="logo">AGRO <span>FORTE</span></div>
+                </div>
+            </div>
+        </header>
+
+        <section class="hero">
+            <div class="hero-content">
+                <h1>O Futuro do Campo é <span>Sustentável</span></h1>
+                <p>Unindo tecnologia de ponta, produtividade e respeito ao meio ambiente para alimentar as próximas gerações.</p>
+                <button class="btn-principal" onclick="abrirModalVideo('modal-video')">Saiba Mais</button>
+            </div>
+        </section>
+
+        <section class="features" id="inovacoes">
+            <div class="section-header">
+                <h2>Inovações no Campo</h2>
+                <p class="introducao-secao">O agronegócio moderno enfrenta o desafio histórico de escalar a produção de alimentos para suprir uma população global em crescimento constante, sem abrir mão da preservação ambiental. Na Agro Forte, acreditamos que o caminho para o equilíbrio está na convergência entre a ciência avançada e o respeito à terra. Desenvolvemos e aplicamos soluções que transformam dados em decisões, otimizam o uso de recursos vitais e regeneram ecossistemas inteiros. Abaixo, apresentamos os pilares tecnológicos fundamentais que norteiam nossas operações, impulsionando a produtividade de forma inteligente, eficiente e totalmente conectada com o amanhã.</p>
+                <span class="instrucao">Clique em cada pilar abaixo para abrir o relatório detalhado</span>
+            </div>
+
+            <div class="cards-grid">
+                <div class="card" onclick="abrirModal('modal-tecnologia')">
+                    <div class="icon">🌱</div>
+                    <h3>Tecnologia Verde</h3>
+                    <p>O uso estratégico de bioinsumos e regeneração natural do solo.</p>
+                    <span class="leia-mais">Clique para saber mais →</span>
+                </div>
+
+                <div class="card" onclick="abrirModal('modal-hidrica')">
+                    <div class="icon">💧</div>
+                    <h3>Gestão Hídrica</h3>
+                    <p>Sistemas automatizados de microirrigação que economizam água doce.</p>
+                    <span class="leia-mais">Clique para saber mais →</span>
+                </div>
+
+                <div class="card" onclick="abrirModal('modal-agro')">
+                    <div class="icon">📊</div>
+                    <h3>Agro 5.0 & IA</h3>
+                    <p>Inteligência artificial e imagens de satélite monitorando o plantio.</p>
+                    <span class="leia-mais">Clique para saber mais →</span>
+                </div>
+
+                <div class="card" onclick="abrirModal('modal-energia')">
+                    <div class="icon">☀️</div>
+                    <h3>Energia Renovável</h3>
+                    <p>Fazendas autossuficientes movidas a matrizes limpas e solares.</p>
+                    <span class="leia-mais">Clique para saber mais →</span>
+                </div>
+
+                <div class="card" onclick="abrirModal('modal-carbono')">
+                    <div class="icon">🔄</div>
+                    <h3>Créditos de Carbono</h3>
+                    <p>Transformação de manejo ecológico em ativos financeiros globais.</p>
+                    <span class="leia-mais">Clique para saber mais →</span>
+                </div>
+
+                <div class="card" onclick="abrirModal('modal-rastreabilidade')">
+                    <div class="icon">🔗</div>
+                    <h3>Rastreabilidade</h3>
+                    <p>Transparência total de ponta a ponta usando selos digitais.</p>
+                    <span class="leia-mais">Clique para saber mais →</span>
+                </div>
+            </div>
+        </section>
+
+    </div> 
+
+    <div id="modal-video" class="modal" onclick="fecharModalVideo('modal-video')">
+        <span class="fechar fechar-flutuante" onclick="fecharModalVideo('modal-video')"></span>
+        
+        <div class="modal-content modal-video-container" onclick="event.stopPropagation()">
+            <div class="modal-body-video">
+                <div class="wrapper-video-youtube">
+                    <iframe id="video-youtube" 
+                            src="https://www.youtube.com/embed/8dIgTNJPUcc?rel=0&modestbranding=1" 
+                            frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                            allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-tecnologia" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <div class="header-left">
+                    <div class="modal-icon">🌱</div>
+                    <h2>Tecnologia Verde e Bioinsumos</h2>
+                </div>
+                <span class="fechar" onclick="fecharModal('modal-tecnologia')"></span>
+            </div>
+            <div class="modal-body-text">
+                <h4>Solo & Biologia</h4>
+                <p>A agricultura convencional dependeu por décadas de fertilizantes sintéticos e defensivos químicos pesados. A transição para a <strong>Tecnologia Verde</strong> redefine essa lógica através do uso de <strong>bioinsumos</strong> — compostos gerados a partir de microrganismos vivos, bactérias benéficas, fungos e extratos naturais.</p>
+                
+                <h4>Manejo Regenerativo do Solo</h4>
+                <p>Ao contrário dos químicos que degradam a microfauna da terra a longo prazo, os bioinsumos atuam em <strong>simbiose com as raízes</strong>. Eles estimulam a planta a absorver os nutrientes já presentes no ecossistema de forma natural, promovendo a <strong>fixação biológica de nitrogênio</strong> e a solubilização de fósforo.</p>
+                
+                <h4>Impacto e Benefícios a Longo Prazo</h4>
+                <p>Essa abordagem protege insetos polinizadores cruciais, como as abelhas, reduz drasticamente a contaminação de lençóis freáticos e garante <strong>alimentos muito mais limpos</strong> para o consumidor final.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-hidrica" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <div class="header-left">
+                    <div class="modal-icon">💧</div>
+                    <h2>Gestão Hídrica de Precisão</h2>
+                </div>
+                <span class="fechar" onclick="fecharModal('modal-hidrica')"></span>
+            </div>
+            <div class="modal-body-text">
+                <h4>Gota a Gota Econômica</h4>
+                <p>A água é o recurso mais valioso da agricultura. Os sistemas de <strong>microirrigação localizada</strong> aplicam a água diretamente na zona radicular das plantas. Isso evita desperdícios gigantescos por evaporação e desvio causados pelo vento.</p>
+                
+                <h4>Sensores Conectados</h4>
+                <p>Sensores instalados em profundidades variadas no solo realizam <strong>leituras em tempo real</strong> do nível de umidade da terra. Esses dados são enviados diretamente à central de controle automática, que determina com <strong>precisão matemática</strong> o momento exato de irrigar.</p>
+                
+                <h4>Preservação de Mananciais</h4>
+                <p>Com essa tecnologia, propriedades conseguem <strong>reduzir o consumo total de água em até 40%</strong>. Esse manejo sustentável protege rios locais, lagos e aquíferos subterrâneos da sobrecarga de captação.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-agro" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <div class="header-left">
+                    <div class="modal-icon">📊</div>
+                    <h2>Agro 5.0 e Inteligência Artificial</h2>
+                </div>
+                <span class="fechar" onclick="fecharModal('modal-agro')"></span>
+            </div>
+            <div class="modal-body-text">
+                <h4>Visão Computacional no Espaço</h4>
+                <p>Através do uso de satélites com câmeras multiespectrais e drones, capturamos assinaturas de luz invisíveis. A <strong>inteligência artificial</strong> analisa essas imagens mapeando índices de clorofila e identificando anomalias no campo.</p>
+                
+                <h4>Ação Cirúrgica Antes do Surto</h4>
+                <p>O sistema consegue prever manchas exatas de pragas ou focos de doenças <strong>dias antes de se espalharem visualmente</strong>. Isso permite que o produtor faça uma aplicação localizada apenas no foco do problema.</p>
+                
+                <h4>Previsão de Safras Inteligente</h4>
+                <p>Algoritmos analisam dados climáticos históricos cruzados com o desenvolvimento real das plantas para entregar estimativas de colheita altamente precisas, facilitando a <strong>logística interna e a venda programada</strong>.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-energia" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <div class="header-left">
+                    <div class="modal-icon">☀️</div>
+                    <h2>Energia Renovável no Campo</h2>
+                </div>
+                <span class="fechar" onclick="fecharModal('modal-energia')"></span>
+            </div>
+            <div class="modal-body-text">
+                <h4>Matrizes Limpas Autossuficientes</h4>
+                <p>A operação de maquinários exige muita eletricidade. O conceito de fazenda sustentável envolve a instalação de <strong>usinas solares fotovoltaicas</strong> em áreas subaproveitadas do terreno ou telhados industriais.</p>
+                
+                <h4>Biomassa e Economia Circular</h4>
+                <p>Resíduos orgânicos e esterco animal são direcionados para biodigestores. O gás metano gerado na decomposição controlada é convertido em <strong>energia térmica e elétrica contínua</strong> para a fazenda.</p>
+                
+                <h4>Descarbonização Prática</h4>
+                <p>A <strong>autogeração energética limpa</strong> reduz a dependência de redes externas fósseis. A fazenda se torna energeticamente resiliente, operando com <strong>emissão zero</strong> de gases poluentes nesse pilar.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-carbono" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <div class="header-left">
+                    <div class="modal-icon">🔄</div>
+                    <h2>Mercado e Créditos de Carbono</h2>
+                </div>
+                <span class="fechar" onclick="fecharModal('modal-carbono')"></span>
+            </div>
+            <div class="modal-body-text">
+                <h4>O Solo como Sequestrador de Carbono</h4>
+                <p>Práticas como o plantio direto, rotação de culturas e manutenção da cobertura vegetal permanente garantem que o dióxido de carbono ($CO_2$) retirado da atmosfera fique <strong>fixado de forma sólida e estável</strong> nas camadas profundas da terra.</p>
+                
+                <h4>Certificação Internacional Rígida</h4>
+                <p>Profissionais terceirizados realizam coletas físicas regulares de amostras de terra e análises matemáticas complexas de imagens de satélite. Comprovado o aumento da matéria orgânica acumulada, a propriedade emite <strong>títulos de créditos de carbono auditados</strong>.</p>
+                
+                <h4>Nova Fonte de Lucro Verde</h4>
+                <p>Esses créditos certificados são negociados em bolsas de valores internacionais para grandes corporações globais de tecnologia ou indústrias que necessitam compensar suas emissões inevitáveis, gerando <strong>receita líquida e bônus financeiros reais</strong> ao agricultor ecológico.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-rastreabilidade" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <div class="header-left">
+                    <div class="modal-icon">🔗</div>
+                    <h2>Rastreabilidade de Ponta a Ponta</h2>
+                </div>
+                <span class="fechar" onclick="fecharModal('modal-rastreabilidade')"></span>
+            </div>
+            <div class="modal-body-text">
+                <h4>A Linha do Tempo do Alimento</h4>
+                <p>A tecnologia de Blockchain cria um <strong>diário digital inviolável</strong>. Desde a semente certificada, passando pelo histórico de irrigação até o transporte — tudo fica registrado e protegido.</p>
+                
+                <h4>Transparência na Palma da Mão</h4>
+                <p>O cliente aponta o celular para um QR Code na embalagem e tem <strong>acesso instantâneo</strong> a todo esse histórico. Isso agrega um valor comercial imenso ao produto final e abre as portas para <strong>mercados de exportação</strong>.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <p class="footer-phrase">Cultivando a inovação com sustentabilidade.</p>
+            <p class="footer-author">
+                &copy; 2026 AGRO FORTE. Desenvolvido por 
+                <span class="seu-nome">Alana Santos Scanacapra</span>
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        function abrirModal(idModal) {
+            document.getElementById(idModal).style.display = "flex";
+            document.body.style.overflow = "hidden";
+        }
+
+        function fecharModal(idModal) {
+            document.getElementById(idModal).style.display = "none";
+            document.body.style.overflow = "auto";
+        }
+
+        function abrirModalVideo(idModal) {
+            document.getElementById(idModal).style.display = "flex";
+            document.body.style.overflow = "hidden";
+            
+            var iframe = document.getElementById('video-youtube');
+            if (iframe) {
+                iframe.src = "https://www.youtube.com/embed/8dIgTNJPUcc?autoplay=1&rel=0&modestbranding=1";
+            }
+        }
+
+        function fecharModalVideo(idModal) {
+            document.getElementById(idModal).style.display = "none";
+            document.body.style.overflow = "auto";
+            
+            var iframe = document.getElementById('video-youtube');
+            if (iframe) {
+                iframe.src = "";
+            }
+        }
+    </script>
+
+</body>
+</html>
